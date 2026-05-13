@@ -38,8 +38,8 @@ const initialProjects = [
   },
   {
     id: 4,
-    title: "AI Nexus",
-    category: "Machine Learning",
+    title: "LLM-Toolchain",
+    category: "RAG Fine-Tuning Chains",
     image: "/public/images/LLM-toolchain.jpg",
     tech: ["LangChain", "FastAPI", "Artificial Intelligence", "Machine Learning", "Python"],
     description: "Toolchain for LLMs built on LangChain, providing a flexible framework for document processing, retrieval-augmented generation (RAG), and model evaluation.",
@@ -133,13 +133,13 @@ function ProjectCard({ project, index, onRemove }: any) {
               <h3 className="text-2xl font-orbitron font-bold text-white mb-2 group-hover:text-primary transition-colors">
                 {project.title}
               </h3>
-              <div className="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+              {/* <div className="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity delay-100">
                 {project.tech.map((t: string) => (
                   <span key={t} className="text-xs bg-white/10 px-2 py-1 rounded text-gray-300">
                     {t}
                   </span>
                 ))}
-              </div>
+              </div> */}
             </div>
           </motion.div>
         </DialogTrigger>
