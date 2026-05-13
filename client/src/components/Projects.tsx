@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, Plus, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTrigger, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
@@ -41,13 +40,14 @@ const initialProjects = [
     id: 4,
     title: "AI Nexus",
     category: "Machine Learning",
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=2565&auto=format&fit=crop",
-    tech: ["Python", "TensorFlow", "FastAPI"],
-    description: "An interface for generative AI models allowing users to create assets for games and movies.",
+    image: "/public/images/LLM-toolchain.jpg",
+    tech: ["LangChain", "FastAPI", "Artificial Intelligence", "Machine Learning", "Python"],
+    description: "Toolchain for LLMs built on LangChain, providing a flexible framework for document processing, retrieval-augmented generation (RAG), and model evaluation.",
     livedemo: "",
-    githublink: "",
+    githublink: "https://github.com/dumplepo/LLM_Toolchain.git",
   },
 ];
+
 
 export default function Projects() {
   const [items, setItems] = useState(initialProjects);
