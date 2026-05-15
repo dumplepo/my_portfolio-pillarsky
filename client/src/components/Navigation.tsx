@@ -4,6 +4,9 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
+const RESUME_DRIVE_FILE_ID = "1HbjT6tizJUylpea-6NRVQeImvP3M_cAp";
+const RESUME_DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${RESUME_DRIVE_FILE_ID}`;
+
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -48,11 +51,18 @@ export default function Navigation() {
             {link.label}
           </a>
         ))}
-        <Button 
-          variant="outline" 
+        <Button
+          asChild
+          variant="outline"
           className="border-primary text-primary hover:bg-primary hover:text-black font-orbitron rounded-none skew-x-[-10deg] neon-blink-hover vibrate-active"
         >
-          RESUME
+          <a
+            href={RESUME_DOWNLOAD_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            RESUME
+          </a>
         </Button>
       </div>
 
@@ -83,6 +93,11 @@ export default function Navigation() {
                 {link.label}
               </a>
             ))}
+            <Button asChild variant="outline" className="mt-4 border-primary text-primary font-orbitron rounded-none skew-x-[-10deg]">
+              <a href={RESUME_DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">
+                RESUME
+              </a>
+            </Button>
           </motion.div>
         )}
       </AnimatePresence>
