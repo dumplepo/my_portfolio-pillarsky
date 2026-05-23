@@ -46,7 +46,6 @@ export default function Hero() {
             <Typewriter
               options={{
                 strings: [
-                  "AI Engineer | Computer Vision, Machine Learning, Data Science, Generate AI",
                   "Senior AI Engineer",
                   "Machine Learning Engineer",
                   "Computer Vision Developer",
