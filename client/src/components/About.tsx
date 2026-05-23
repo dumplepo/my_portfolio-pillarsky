@@ -112,7 +112,7 @@ export default function About() {
           </h2>
           <div className="glass-panel p-8 rounded-2xl space-y-6 text-lg font-space text-gray-300 leading-relaxed border-l-4 border-primary">
             <p>
-              I’m an AI engineer with about 8 years of experience working on machine learning, computer vision, and automation systems. My main gig is building scalable, production-ready AI—basically, taking models from concept to something businesses can actually use. I’m hands-on across the whole stack, from training and fine-tuning models to deploying and integrating them. My focus is mostly on LLMs, NLP, and enterprise AI, but I’ve also worked with a few startups to turn cutting-edge AI into real-world solutions that actually solve problems.  
+              I’m an AI engineer with about 8 years of experience working on machine learning, computer vision, and automation systems. My main gig is building scalable, production-ready AI. Basically, taking models from concept to something businesses can actually use. I’m hands-on across the whole stack, from training and fine-tuning models to deploying and integrating them. My focus is mostly on LLMs, NLP, and enterprise AI, but I’ve also worked with a few startups to turn cutting-edge AI into real-world solutions that actually solve problems.  
             </p>
           </div>
           

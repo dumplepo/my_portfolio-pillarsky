@@ -8,9 +8,9 @@ import { FaDiscord } from "react-icons/fa6";
 export default function Contact() {
   const socialLinks = [
     { name: "GitHub", href: "https://github.com/dumplepo", icon: Github },
-    { name: "Discord", href: "@pillarsky1226", icon: FaDiscord },
+    // { name: "Discord", href: "@pillarsky1226", icon: FaDiscord },
     { name: "Telegram", href: "@pillarsky1226", icon: Send },
-    { name: "LinkedIn", href: "https://linkedin.com/in/kevin-sato-74611240b/", icon: Linkedin },
+    // { name: "LinkedIn", href: "https://linkedin.com/in/kevin-sato-74611240b/", icon: Linkedin },
   ];
 
   return (
