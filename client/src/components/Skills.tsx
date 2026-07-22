@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { FaReact, FaNodeJs, FaDocker, FaAws, FaBrain, FaChartLine, FaProjectDiagram, FaEye } from "react-icons/fa";
+import { FaFlutter } from "react-icons/fa6";
 import {
   SiTypescript,
   SiTailwindcss,
@@ -35,7 +36,7 @@ const skills = [
   { name: "Tailwind", icon: SiTailwindcss, level: 95 },
   { name: "PostgreSQL", icon: SiPostgresql, level: 75 },
   { name: "Docker", icon: FaDocker, level: 70 },
-  { name: "AWS", icon: FaAws, level: 65 },
+  { name: "Flutter", icon: FaFlutter, level: 65 },
 ];
 
 export default function Skills() {
