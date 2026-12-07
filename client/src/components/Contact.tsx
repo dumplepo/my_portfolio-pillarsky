@@ -33,7 +33,7 @@ export default function Contact() {
                  <div className="p-3 bg-white/5 rounded-full border border-white/10">
                    <Mail className="w-6 h-6" />
                  </div>
-                 <span className="font-rajdhani text-lg">dumplepo@gmail.com</span>
+                 <span className="font-rajdhani text-lg">junhaong27@gmail.com</span>
                </div>
                
                <div className="flex items-center gap-4 text-gray-300 hover:text-primary transition-colors">

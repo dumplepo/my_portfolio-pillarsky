@@ -4,7 +4,7 @@ import { Code, Cpu } from "lucide-react";
 
 export default function About() {
   const stats = [
-    { label: "Years Experience", value: "8+" },
+    { label: "Years Experience", value: "10+" },
     { label: "Projects Built", value: "50+" },
     { label: "Happy Clients", value: "20+" },
   ];
@@ -112,7 +112,9 @@ export default function About() {
           </h2>
           <div className="glass-panel p-8 rounded-2xl space-y-6 text-lg font-space text-gray-300 leading-relaxed border-l-4 border-primary">
             <p>
-              I’m an AI engineer with about 8 years of experience working on machine learning, computer vision, and automation systems. My main gig is building scalable, production-ready AI. Basically, taking models from concept to something businesses can actually use. I’m hands-on across the whole stack, from training and fine-tuning models to deploying and integrating them. My focus is mostly on LLMs, NLP, and enterprise AI, but I’ve also worked with a few startups to turn cutting-edge AI into real-world solutions that actually solve problems.  
+              I'm a Senior AI & Full-Stack Engineer with 10+ years of experience building scalable web applications, enterprise platforms, and production-grade AI systems across multiple industries. My expertise spans Python, TypeScript, Node.js, NLP, GraphRAG, RAG pipelines, multi-agent systems, and cloud infrastructure, with hands-on experience in LLM evaluation, training data curation, annotation quality, model response assessment, and AI safety testing.
+              <br />
+              I'm particularly passionate about advancing AI through model training, evaluation, and human feedback, combining my software engineering background with practical experience in improving model accuracy, reasoning quality, and reliability. I'm currently expanding my focus toward AI model training, data annotation, LLM evaluation, and AI research projects.
             </p>
           </div>
           

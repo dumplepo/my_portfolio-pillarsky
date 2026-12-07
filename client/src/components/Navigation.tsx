@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
 const RESUME_DRIVE_FILE_ID = "1HbjT6tizJUylpea-6NRVQeImvP3M_cAp";
-const RESUME_DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${RESUME_DRIVE_FILE_ID}`;
+const RESUME_DOWNLOAD_URL = `https://flowcv.com/resume/65kq0g306sq2`;
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);

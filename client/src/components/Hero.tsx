@@ -48,8 +48,8 @@ export default function Hero() {
                 strings: [
                   "Senior AI Engineer",
                   "Machine Learning Engineer",
-                  "Computer Vision Developer",
                   "Full Stack Developer",
+                  "Software Developer",
                 ],
                 autoStart: true,
                 loop: true,
